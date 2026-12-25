@@ -243,7 +243,7 @@ The selected model achieved the following class-wise results on the 25% validati
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Pooja-malipatil/Network-Congestion-Prediction.git
+git clone https://github.com/Ragul-ox/Network-Congestion-Prediction.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -331,10 +331,10 @@ Running `train_model.py` generates the following files:
 
 ## 👩‍💻 Author
 
-**Pooja Malipatil**
+**Ragul**
 
-- GitHub: [@Pooja-malipatil](https://github.com/Pooja-malipatil)
-- Project Repository: [Network Congestion Prediction](https://github.com/Pooja-malipatil/Network-Congestion-Prediction)
+- GitHub: [@Ragul-ox](https://github.com/Ragul-ox)
+- Project Repository: [Network Congestion Prediction](https://github.com/Ragul-ox/Network-Congestion-Prediction)
 
 ---
 
